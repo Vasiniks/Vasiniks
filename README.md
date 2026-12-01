@@ -59,9 +59,11 @@ git clone https://github.com/Vasiniks/bubble.git && cd bubble && ./build.sh inst
 
 I'm the sole member of **[GEHIRNS](https://github.com/GEHIRNS)**: open models made smaller by measuring where their bits matter, then putting them there. Every model is scored on the same 2,313 tasks and set against the memory it actually takes on one 12 GB GPU.
 
-<a href="https://huggingface.co/GEHIRNS/magi-1.3-1.7B"><img src="https://raw.githubusercontent.com/Vasiniks/Vasiniks/main/assets/magi-1.3-1.7B-density.png" width="100%" alt="Capability density in error-rate halvings per GiB: magi-1.3-1.7B 2.207, magi-1.2-2B 1.305, magi-1.1-2B 1.149, magi-1.0-2B 1.071, LFM3-1.7B BF16 0.613, Qwen3.5-2B BF16 0.385" /></a>
+<a href="https://huggingface.co/GEHIRNS/magi-1.3-1.7B"><img src="https://raw.githubusercontent.com/Vasiniks/Vasiniks/main/assets/magi-1.3-1.7B-banner.png" width="100%" alt="MAGI 1.3-1.7B · GEHIRNS · LFM3-1.7B · GGUF" /></a>
 
-**New: [magi-1.3-1.7B](https://huggingface.co/GEHIRNS/magi-1.3-1.7B)** moves magi onto LiquidAI's LFM3-1.7B, a hybrid of short convolutions and attention. It scores 72.5% in 0.84 GiB, which beats Qwen3.5-2B at full BF16 (71.7%) in 5.6× less memory, and it thinks 41% less than magi-1.2-2B. One round of fine-tuning, one of DPO, every layer kept.
+<a href="https://huggingface.co/GEHIRNS/magi-1.3-1.7B"><img src="https://raw.githubusercontent.com/Vasiniks/Vasiniks/main/assets/magi-1.3-1.7B-card.png" width="100%" alt="magi-1.3-1.7B against LFM3-1.7B at BF16: 3.8× less memory (0.84 vs 3.22 GiB), 97% of the BF16 score kept (72.5% vs 74.5%), 3.6× capability per GiB (density 2.207 vs 0.613)" /></a>
+
+**New: [magi-1.3-1.7B](https://huggingface.co/GEHIRNS/magi-1.3-1.7B)** moves magi onto LiquidAI's LFM3-1.7B, a hybrid of short convolutions and attention. Against its own base at BF16 (the card above), it keeps 97% of the score in 3.8× less memory. Its 72.5% also beats Qwen3.5-2B at full BF16 (71.7%) in 5.6× less memory, and it thinks 41% less than magi-1.2-2B. One round of fine-tuning, one of DPO, every layer kept.
 
 | Model | Base | Memory | Score | Density | |
 |:--|:--|--:|--:|--:|:--|
