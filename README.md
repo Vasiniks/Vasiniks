@@ -7,8 +7,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=9CC8F2&center=true&vCenter=true&width=640&lines=Sole+member+of+GEHIRNS+%C2%B7+capability+per+GB;magi-1.2-2B+%C2%B7+Qwen3.5-2B+in+1.23+GiB;sprint+%C2%B7+a+coding+agent+for+tiny+local+models;lobotomy+%C2%B7+break+a+small+LLM%2C+live;Frontend+%C2%B7+React+%C2%B7+Three.js+%C2%B7+GSAP;Native+macOS+apps+in+Swift+%26+SwiftUI;Blindfolded+cuber+%C2%B7+Balatro%2C+rebuilt+in+Desmos" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2F6DB5&center=true&vCenter=true&width=640&lines=Sole+member+of+GEHIRNS+%C2%B7+capability+per+GB;magi-1.2-2B+%C2%B7+Qwen3.5-2B+in+1.23+GiB;sprint+%C2%B7+a+coding+agent+for+tiny+local+models;lobotomy+%C2%B7+break+a+small+LLM%2C+live;Frontend+%C2%B7+React+%C2%B7+Three.js+%C2%B7+GSAP;Native+macOS+apps+in+Swift+%26+SwiftUI;Blindfolded+cuber+%C2%B7+Balatro%2C+rebuilt+in+Desmos" alt="Sole member of GEHIRNS, magi-1.2-2B, sprint, lobotomy, frontend, Swift, blindfolded cubing" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=9CC8F2&center=true&vCenter=true&width=640&lines=Sole+member+of+GEHIRNS+%C2%B7+capability+per+GB;magi-1.3-1.7B+%C2%B7+72.5%25+in+0.84+GiB;Bubble+%C2%B7+a+system+monitor+in+the+notch;sprint+%C2%B7+a+coding+agent+for+tiny+local+models;lobotomy+%C2%B7+break+a+small+LLM%2C+live;Frontend+%C2%B7+React+%C2%B7+Three.js+%C2%B7+GSAP;Blindfolded+cuber+%C2%B7+Balatro%2C+rebuilt+in+Desmos" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2F6DB5&center=true&vCenter=true&width=640&lines=Sole+member+of+GEHIRNS+%C2%B7+capability+per+GB;magi-1.3-1.7B+%C2%B7+72.5%25+in+0.84+GiB;Bubble+%C2%B7+a+system+monitor+in+the+notch;sprint+%C2%B7+a+coding+agent+for+tiny+local+models;lobotomy+%C2%B7+break+a+small+LLM%2C+live;Frontend+%C2%B7+React+%C2%B7+Three.js+%C2%B7+GSAP;Blindfolded+cuber+%C2%B7+Balatro%2C+rebuilt+in+Desmos" alt="Sole member of GEHIRNS, magi-1.3-1.7B, Bubble, sprint, lobotomy, frontend, blindfolded cubing" />
   </picture>
 </p>
 
@@ -39,18 +39,40 @@
 
 <p align="center">I make open models smaller, websites move, and Mac apps stay out of the way.</p>
 
+## 🫧 Bubble, a monitor in the notch
+
+<a href="https://github.com/Vasiniks/bubble"><img src="https://raw.githubusercontent.com/Vasiniks/bubble/main/docs/performance.png" width="100%" alt="Bubble open around the MacBook notch: live graphs for CPU, memory, GPU, disk, network and battery on the left, a music player on the right" /></a>
+
+A pure-black system monitor that wraps around the MacBook's camera. Closed, it's four readings beside the notch: core temperature and CPU load on one side, GPU load and battery time on the other. Hover and it springs open into six live graphs, a music player that follows whatever is playing (browser tabs included), and a quick terminal. Core temperatures come straight from the SMC, at about 0.13 ms of CPU per read.
+
+```bash
+git clone https://github.com/Vasiniks/bubble.git && cd bubble && ./build.sh install
+```
+
+<p>
+  <img src="https://img.shields.io/badge/Swift-13223A?style=flat-square&logo=swift&logoColor=F05138" alt="Swift" />
+  <img src="https://img.shields.io/badge/SwiftUI-13223A?style=flat-square&logo=swift&logoColor=F05138" alt="SwiftUI" />
+  <img src="https://img.shields.io/badge/macOS%2014%2B-13223A?style=flat-square&logo=apple&logoColor=white" alt="macOS 14+" />
+</p>
+
 ## 🧪 GEHIRNS, a lab of one
 
 I'm the sole member of **[GEHIRNS](https://github.com/GEHIRNS)**: open models made smaller by measuring where their bits matter, then putting them there. Every model is scored on the same 2,313 tasks and set against the memory it actually takes on one 12 GB GPU.
 
-<a href="https://huggingface.co/GEHIRNS/magi-1.2-4B"><img src="https://raw.githubusercontent.com/Vasiniks/Vasiniks/main/assets/magi-1.2-4B-headline.png" width="100%" alt="magi-1.2-4B vs Qwen3.5-4B BF16: 3.7× less memory, 98% of the BF16 score kept, 2.8× faster decoding, 3.5× capability per GiB" /></a>
+<a href="https://huggingface.co/GEHIRNS/magi-1.3-1.7B"><img src="https://raw.githubusercontent.com/Vasiniks/Vasiniks/main/assets/magi-1.3-1.7B-density.png" width="100%" alt="Capability density in error-rate halvings per GiB: magi-1.3-1.7B 2.207, magi-1.2-2B 1.305, magi-1.1-2B 1.149, magi-1.0-2B 1.071, LFM3-1.7B BF16 0.613, Qwen3.5-2B BF16 0.385" /></a>
 
-- **[magi-1.2-2B](https://huggingface.co/GEHIRNS/magi-1.2-2B)**: Qwen3.5-2B in 1.23 GiB, trained once against repetition loops. sprint runs it by default.
-- **[magi-1.2-4B](https://huggingface.co/GEHIRNS/magi-1.2-4B)** (the chart): Qwen3.5-4B in 2.55 GiB. It's [magi-1.1-4B](https://huggingface.co/GEHIRNS/magi-1.1-4B) (a LoRA that teaches it to finish its thinking) with its bits refit by measurement.
-- **[seele-1.0-3.3B](https://github.com/GEHIRNS/seele)**: a 4B decision model with a quarter of its layers removed and no training: 1.8× less GPU memory at 98% of the score.
+**New: [magi-1.3-1.7B](https://huggingface.co/GEHIRNS/magi-1.3-1.7B)** moves magi onto LiquidAI's LFM3-1.7B, a hybrid of short convolutions and attention. It scores 72.5% in 0.84 GiB, which beats Qwen3.5-2B at full BF16 (71.7%) in 5.6× less memory, and it thinks 41% less than magi-1.2-2B. One round of fine-tuning, one of DPO, every layer kept.
+
+| Model | Base | Memory | Score | Density | |
+|:--|:--|--:|--:|--:|:--|
+| **[magi-1.3-1.7B](https://huggingface.co/GEHIRNS/magi-1.3-1.7B)** | LFM3-1.7B | **0.84 GiB** | **72.5%** | **2.207** | Densest yet |
+| [magi-1.2-2B](https://huggingface.co/GEHIRNS/magi-1.2-2B) | Qwen3.5-2B | 1.23 GiB | 67.1% | 1.305 | sprint's default |
+| [magi-1.2-4B](https://huggingface.co/GEHIRNS/magi-1.2-4B) | Qwen3.5-4B | 2.55 GiB | 81.9% | 0.968 | Highest score |
+
+Plus **[seele-1.0-3.3B](https://github.com/GEHIRNS/seele)**, a 4B decision model with a quarter of its layers removed and no training: 1.8× less GPU memory at 98% of the score.
 
 ```bash
-ollama run hf.co/GEHIRNS/magi-1.2-2B
+ollama run hf.co/GEHIRNS/magi-1.3-1.7B
 ```
 
 **Paper:** [*Where the Bits Go*](https://doi.org/10.5281/zenodo.23630199) (Zenodo, 2026). The recipe and the data behind every table are in [GEHIRNS/magi](https://github.com/GEHIRNS/magi), and a rebuild matches the release byte for byte.
@@ -93,11 +115,9 @@ Break a small language model on purpose, live, while you chat with it. Watch eac
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🧩 Dovetail <sup>🔒 private beta</sup></h3>
-A local-first, multiplayer control plane for coding agents. An orchestrator plans the work, fans it out to Claude Code, OpenCode and Codex in tiled panes, then reviews and merges.
+<h3><a href="https://github.com/Vasiniks/instinct">🃏 instinct</a></h3>
+An agent that plays Balatro. Code simulates each move, a small decision model judges, and confidence gates decide who acts. It won 2 of its first 8 games at White stake.
 <br/><br/>
-<img src="https://img.shields.io/badge/Electron-13223A?style=flat-square&logo=electron&logoColor=9FEAF9" alt="Electron" />
-<img src="https://img.shields.io/badge/React-13223A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/TypeScript-13223A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
 </td>
 <td width="50%" valign="top">
@@ -108,29 +128,34 @@ One Claude Code session, two providers: a localhost proxy that sends <code>muse-
 <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows-13223A?style=flat-square&logo=apple&logoColor=white" alt="macOS and Windows" />
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Vasiniks/instinct">🃏 instinct</a></h3>
-An agent that plays Balatro. Code simulates each move, a small decision model judges, and confidence gates decide who acts. It won 2 of its first 8 games at White stake.
-<br/><br/>
-<img src="https://img.shields.io/badge/TypeScript-13223A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Vasiniks/OpenFlow">🌊 OpenFlow</a></h3>
-A one-line install that turns a coding agent into a frontend studio: skills, MCP servers, plugins and specialist agents for five agent CLIs.
-<br/><br/>
-<img src="https://img.shields.io/badge/JavaScript-13223A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-<img src="https://img.shields.io/badge/MCP-13223A?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
-</td>
-</tr>
 </table>
 
 ## 🛠️ Also
 
-- **[Strange Attractors](https://github.com/Vasiniks/Strange-Attractors-Phase-Map-Explorer)**: the largest Lyapunov exponent for every pixel of a parameter plane, on the GPU. <a href="https://vasiniks.github.io/Strange-Attractors-Phase-Map-Explorer/"><img src="https://img.shields.io/badge/%E2%96%B6%20live-E0782F?style=flat-square" alt="Live" /></a> <img src="https://img.shields.io/badge/WebGL-13223A?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
-- **[Meridian Hex](https://vasiniks.github.io/Meridian/)**: a product page with the pencil rendered in real-time 3D. <a href="https://vasiniks.github.io/Meridian/"><img src="https://img.shields.io/badge/%E2%96%B6%20live-E0782F?style=flat-square" alt="Live" /></a> <img src="https://img.shields.io/badge/Three.js-13223A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-- **[Bubble](https://github.com/Vasiniks/bubble)**: a pure-black system monitor that wraps around the MacBook notch. <img src="https://img.shields.io/badge/Swift-13223A?style=flat-square&logo=swift&logoColor=F05138" alt="Swift" />
-- **[icantkeeptrackofmyais](https://github.com/Vasiniks/icantkeeptrackofmyais)**: an edge-docked status light for every AI coding agent on your Mac. <img src="https://img.shields.io/badge/SwiftUI-13223A?style=flat-square&logo=swift&logoColor=F05138" alt="SwiftUI" />
+<table>
+<tr>
+<td width="33%" valign="top">
+<h4><a href="https://github.com/Vasiniks/Strange-Attractors-Phase-Map-Explorer">🌀 Strange Attractors</a></h4>
+The largest Lyapunov exponent for every pixel of a parameter plane, on the GPU.
+<br/><br/>
+<a href="https://vasiniks.github.io/Strange-Attractors-Phase-Map-Explorer/"><img src="https://img.shields.io/badge/%E2%96%B6%20live-E0782F?style=flat-square" alt="Live" /></a>
+<img src="https://img.shields.io/badge/WebGL-13223A?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+</td>
+<td width="33%" valign="top">
+<h4><a href="https://vasiniks.github.io/Meridian/">✏️ Meridian Hex</a></h4>
+A product page with the pencil rendered in real-time 3D.
+<br/><br/>
+<a href="https://vasiniks.github.io/Meridian/"><img src="https://img.shields.io/badge/%E2%96%B6%20live-E0782F?style=flat-square" alt="Live" /></a>
+<img src="https://img.shields.io/badge/Three.js-13223A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+</td>
+<td width="33%" valign="top">
+<h4><a href="https://github.com/Vasiniks/icantkeeptrackofmyais">🚦 icantkeeptrackofmyais</a></h4>
+An edge-docked status light for every AI coding agent on your Mac.
+<br/><br/>
+<img src="https://img.shields.io/badge/SwiftUI-13223A?style=flat-square&logo=swift&logoColor=F05138" alt="SwiftUI" />
+</td>
+</tr>
+</table>
 
 <sub>Off the clock: blindfolded cubing with my own [3BLD trainer](https://vasiniks.github.io/3bld-trainer/) and [solve analytics](https://vasiniks.github.io/solve-lab-v2/), Balatro rebuilt in Desmos ([BAlrotro](https://github.com/Vasiniks/BAlrotro)), a Unity shadow-puzzle game, and an STM32 synth in C++.</sub>
 
